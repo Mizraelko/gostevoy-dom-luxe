@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "projects": {
+    "web": "apps/web",
+    "mobile": "apps/mobile",
+    "ui": "packages/ui",
+    "shared": "packages/shared"
+  }
+}
+
+
+

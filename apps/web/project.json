@@ -1,0 +1,25 @@
+{
+  "name": "web",
+  "sourceRoot": "apps/web/src",
+  "targets": {
+    "dev": {
+      "command": "npm run dev",
+      "options": { "cwd": "apps/web" }
+    },
+    "build": {
+      "command": "npm run build",
+      "options": { "cwd": "apps/web" }
+    },
+    "lint": {
+      "command": "npm run lint",
+      "options": { "cwd": "apps/web" }
+    },
+    "typecheck": {
+      "command": "npm run typecheck",
+      "options": { "cwd": "apps/web" }
+    }
+  }
+}
+
+
+

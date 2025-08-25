@@ -1,0 +1,21 @@
+{
+  "name": "mobile",
+  "sourceRoot": "apps/mobile",
+  "targets": {
+    "dev": {
+      "command": "npm run dev",
+      "options": { "cwd": "apps/mobile" }
+    },
+    "lint": {
+      "command": "echo no-lint",
+      "options": { "cwd": "apps/mobile" }
+    },
+    "typecheck": {
+      "command": "npm run typecheck",
+      "options": { "cwd": "apps/mobile" }
+    }
+  }
+}
+
+
+

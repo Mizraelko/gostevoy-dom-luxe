@@ -1,0 +1,12 @@
+{
+  "name": "ui",
+  "sourceRoot": "packages/ui/src",
+  "targets": {
+    "typecheck": {
+      "command": "tsc -p packages/ui/tsconfig.json --noEmit"
+    }
+  }
+}
+
+
+

@@ -1,0 +1,12 @@
+{
+  "name": "shared",
+  "sourceRoot": "packages/shared/src",
+  "targets": {
+    "typecheck": {
+      "command": "tsc -p packages/shared/tsconfig.json --noEmit"
+    }
+  }
+}
+
+
+
